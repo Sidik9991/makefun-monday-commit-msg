@@ -4,7 +4,7 @@
 - Repo: https://github.com/Sidik9991/makefun-monday-commit-msg
 - Bounty: The Monday Morning Commit Message — one sentence, git-commit voice, why production broke on Monday morning. Gate: 1–200 chars, UTF-8, non-blank. Prize $2 winner-takes-all. Deadline 2026-12-01T10:15Z (17:15 WIB 1 Des).
 - Fee: none (API `entry_fee: null`). Quota before submit: `can_submit: true`, day left 5/5.
-- Status: **BUILT, UJI passed — ready to bundle/check/submit.**
+- Status: **BUILT, UJI passed — NOT YET bundled/checked/submitted.** Builder subagent's usage rows attach only after its run completes (kit rule: a subagent does not bundle/submit). Parent bundles+submits per `~/workspace/makefun-monday-batch/HANDOFF-bundle-submit.md`. Builder agent_id `4e8a79f6-9673-45ba-a0ee-cd6636aaab05`.
 
 ## Entry
 
